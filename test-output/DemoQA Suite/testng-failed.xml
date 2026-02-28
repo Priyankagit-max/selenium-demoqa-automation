@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [DemoQA Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="CheckBox Tests(failed)">
+    <classes>
+      <class name="tests.CheckBoxTest">
+        <methods>
+          <include name="testSelectHome"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.CheckBoxTest -->
+    </classes>
+  </test> <!-- CheckBox Tests(failed) -->
+  <test thread-count="5" name="WebTable Tests(failed)">
+    <classes>
+      <class name="tests.WebTableTest">
+        <methods>
+          <include name="testAddRecord" invocation-numbers="0 1"/>
+          <include name="testSearch"/>
+          <include name="testDelete"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.WebTableTest -->
+    </classes>
+  </test> <!-- WebTable Tests(failed) -->
+  <test thread-count="5" name="Buttons Tests(failed)">
+    <classes>
+      <class name="tests.ButtonsTest">
+        <methods>
+          <include name="testRightClick"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.ButtonsTest -->
+    </classes>
+  </test> <!-- Buttons Tests(failed) -->
+  <test thread-count="5" name="Windows Tests(failed)">
+    <classes>
+      <class name="tests.WindowsTest">
+        <methods>
+          <include name="testNewWindow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.WindowsTest -->
+    </classes>
+  </test> <!-- Windows Tests(failed) -->
+  <test thread-count="5" name="Form Tests(failed)">
+    <classes>
+      <class name="tests.PracticeFormTest">
+        <methods>
+          <include name="testSubmitForm"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.PracticeFormTest -->
+    </classes>
+  </test> <!-- Form Tests(failed) -->
+</suite> <!-- Failed suite [DemoQA Suite] -->
