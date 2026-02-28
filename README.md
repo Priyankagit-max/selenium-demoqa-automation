@@ -62,12 +62,4 @@ src/test/resources/
 - Window and Tab switching
 - @DataProvider for data driven testing
 
-## Common Issues
 
-### CDP Warning in console
-This warning is harmless, tests still run fine:
-`WARNING: Unable to find CDP implementation matching 145`
-
-### Ad overlay issues on demoqa.com
-The BasePage.removeAds() method handles this automatically
-by removing ad iframes before interacting with buttons.
